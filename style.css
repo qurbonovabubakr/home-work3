@@ -7,9 +7,7 @@
     margin: auto;
     max-width: 1200px;
     margin-top: 20px;
-    /* background-image: url('./photo_2026-11-28_20-59-23.jpg');
-    background-size: cover;
-    background-position: center; */
+    background-image: url('./soya.png');
 }
 
 .q {
@@ -44,8 +42,55 @@
     color: white;
 }
 
-.qq {
+.qq{
     display: none;
+}
+
+.w{
+    padding-top: 100px;
+    margin-left: 30px;
+    height: 400px;
+}
+.w1 span{
+    color: #F15525;
+}
+.w1-but{
+    background-color: #F15525;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 100px;
+    color: white;
+}
+.w1 p{
+    font-size: 18px;
+}
+.w1-khat{
+    border: 1px solid gray;
+    position: absolute;
+    margin-top: -80px;
+    width: 200px;
+}
+.w1 h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.w1-img{
+    position: relative;
+    top: -350px;
+    left: 660px;
+}
+.w-1{
+    position: relative;
+    /* left: 370px; */
+    top: 105px;
+}
+.w-2{
+    position: relative;
+    left: 300px;
+    top: 115px;
+}
+.w-3{
+    left: 270px;
+    /* top: 100px; */
 }
 
 @media (max-width: 500px) {
