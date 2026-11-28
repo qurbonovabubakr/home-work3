@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.section1 {
+    margin: auto;
+    max-width: 1200px;
+    margin-top: 20px;
+    /* background-image: url('./photo_2026-11-28_20-59-23.jpg');
+    background-size: cover;
+    background-position: center; */
+}
+
+.q {
+    background-color: #ffffff;
+    border-radius: 75px;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    width: 1150px;
+}
+
+.q1 {
+    display: flex;
+    gap: 32px;
+    margin-left: -300px;
+}
+
+.q-but1 {
+    border: none;
+    font-size: 15px;
+    margin-right: 10px;
+    background-color: white;
+}
+
+.q-but2 {
+    background-color: #38BFF2;
+    border: none;
+    padding: 10px;
+    border-radius: 100px;
+    color: white;
+}
+
+.qq {
+    display: none;
+}
+
+@media (max-width: 500px) {
+    .q {
+        display: none;
+    }
+
+    .qq {
+        display: block;
+        background-color: #ffffff;
+        border-radius: 75px;
+        padding: 12px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+        width: 300px;
+        margin-left: 20px;
+    }
+
+    .qq-but {
+        background-color: #38BFF2;
+        border: none;
+        padding: 10px;
+        border-radius: 100px;
+        color: white;
+    }
+}
