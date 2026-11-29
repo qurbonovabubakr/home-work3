@@ -8,6 +8,7 @@
     max-width: 1200px;
     margin-top: 20px;
     background-image: url('./soya.png');
+    /* height: 600px; */
 }
 
 .q {
@@ -42,56 +43,65 @@
     color: white;
 }
 
-.qq{
+.qq {
     display: none;
 }
 
-.w{
+.w {
     padding-top: 100px;
     margin-left: 30px;
-    height: 400px;
+    height: 420px;
+    position: relative;
 }
-.w1 span{
+
+.w1 span {
     color: #F15525;
 }
-.w1-but{
+
+.w1-but {
     background-color: #F15525;
     border: none;
     padding: 15px 20px;
     border-radius: 100px;
     color: white;
 }
-.w1 p{
+
+.w1 p {
     font-size: 18px;
 }
-.w1-khat{
+
+.w1-khat {
     border: 1px solid gray;
     position: absolute;
     margin-top: -80px;
     width: 200px;
 }
-.w1 h1{
+
+.w1 h1 {
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-.w1-img{
-    position: relative;
-    top: -350px;
+
+.w1-img {
+    position: absolute;
+    top: 100px;
     left: 660px;
 }
-.w-1{
-    position: relative;
-    /* left: 370px; */
-    top: 105px;
+
+.w-1 {
+    margin-left: 465px;
+    box-shadow: 0px 0px 25px white;
+    box-shadow: 0 0 0 12px rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    margin-top: 110px;
 }
-.w-2{
-    position: relative;
-    left: 300px;
-    top: 115px;
+
+.w-poyon {
+    margin-left: -190px;
+    width: 116%;
+    height: 1200px;
+    color: #EBF3F5;
 }
-.w-3{
-    left: 270px;
-    /* top: 100px; */
-}
+
 
 @media (max-width: 500px) {
     .q {
@@ -117,5 +127,214 @@
         padding: 10px;
         border-radius: 100px;
         color: white;
+    }
+
+    .w1 {
+        text-align: center;
+        font-size: 15px;
+        margin-left: -17px;
+    }
+
+    .w1-but {
+        padding: 30px 80px;
+    }
+
+    .w1 button {
+        font-size: 18px;
+    }
+
+    .w1-img {
+        position: static;
+        display: block;
+        width: 100%;
+        margin: 100px -10px;
+        margin-left: -10px;
+    }
+
+    .w-1 {
+        display: none;
+    }
+
+    .w1-khat {
+        width: 360px;
+        text-align: center;
+    }
+
+    .w1-img {
+        background-image: url('./Group\ 1179.png');
+        width: 100%
+    }
+
+}
+
+.section2 {
+    padding: 60px 0 80px;
+    background-color: #ffffff;
+    position: absolute;
+    top: 700px;
+    width: 100%;
+}
+
+.e1 {
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.e2 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 600;
+    color: #22253b;
+    margin-bottom: 35px;
+}
+
+.e3 {
+    background-color: #eaf2f5;
+    border-radius: 48px;
+    padding: 40px 60px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.e4 img {
+    width: 390px;
+    display: block;
+}
+
+.e5 {
+    padding-bottom: 40px;
+    margin-right: 100px;
+}
+
+.e6,
+.e7,
+.e8 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.e8 {
+    margin-bottom: 24px;
+}
+
+.e9 {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 11px 22px;
+    border-radius: 44px;
+}
+
+.e10 {
+    background-color: #5096ff;
+}
+
+.e11 {
+    background-color: #ffb359;
+}
+
+.e12 {
+    background-color: #ff6f50;
+}
+
+.e13 {
+    background-color: #4bd071;
+}
+
+.e14 {
+    background-color: #50c0ff;
+}
+
+.e15 {
+    background-color: #4b77b9;
+}
+
+.e16 {
+    background-color: #af93ff;
+}
+
+.e17 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #22253b;
+}
+
+@media (max-width: 500px) {
+    .section2 {
+        background-image: none;
+        margin-top: 400px;
+    }
+
+    .e2 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .e3 {
+        background-color: #eaf2f5;
+        border-radius: 30px;
+        width: 300px;
+        margin: 0 auto;
+        padding: 20px 15px
+    }
+
+    .e4,
+    .e17 {
+        display: none;
+    }
+
+    .e5 {
+        padding-bottom: 0;
+    }
+
+    .e6,
+    .e7,
+    .e8 {
+        display: block;
+        margin-bottom: 0;
+    }
+
+    .e9 {
+        text-align: center;
+        padding: 14px 10px;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .e10,
+    .e13,
+    .e14 {
+        width: 270px;
+    }
+
+    .e11,
+    .e12,
+    .e15,
+    .e16 {
+        display: inline-block;
+    }
+
+    .e11 {
+        width: 270px;
+        margin-right: 6px;
+    }
+
+    .e12 {
+        width: 270px;
+    }
+
+    .e15 {
+        width: 270px;
+        margin-right: 6px;
+        margin-bottom: 10;
+    }
+
+    .e16 {
+        width: 270px;
+        margin-bottom: 0;
     }
 }
