@@ -8,7 +8,6 @@
     max-width: 1200px;
     margin-top: 20px;
     background-image: url('./soya.png');
-    /* height: 600px; */
 }
 
 .q {
@@ -433,15 +432,15 @@
         box-sizing: border-box;
     }
 
-    .r5+.r5 {
+    .r5, .r5 {
         margin-right: 0;
     }
 
-    .r5+.r5+.r5 {
+    .r5,.r10 {
         margin-right: 10px;
     }
 
-    .r5+.r5+.r5+.r5 {
+    .r5, .r10 {
         margin-right: 0;
     }
 
@@ -483,9 +482,7 @@
 
 .section4 {
     background-color: #eaf2f5;
-    background-image: url("./bg4.png");
-    background-size: cover;
-    background-position: center;
+    /* background-image: url("./soya.png"); */
     border-radius: 0 0 50px 50px;
     padding: 110px 0 80px;
     margin-top: -50px;
@@ -596,7 +593,7 @@
 @media (max-width: 500px) {
     .section4 {
         background-color: #eaf2f5;
-        background-image: url("./bg4-mobile.png");
+        background-image: url("./soya.png");
         background-size: cover;
         background-position: center top;
         border-radius: 0 0 30px 30px;
